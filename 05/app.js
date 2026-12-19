@@ -8,7 +8,17 @@ const stats = {
 };
 
 /* tutaj umieść swój kod */
+const pEl = document.querySelectorAll('p');
 
+const handleParagraphClick = function(e) {
+    const paragraph = e.currentTarget;
+    const id = paragraph.dataset.id;
+    console.log(id);
+}
+
+pEl.forEach(function(item) {
+    item.addEventListener('click', handleParagraphClick);
+})
 
 /* nie modyfikuj kodu poniżej, ale przeanalizuj go */
 
