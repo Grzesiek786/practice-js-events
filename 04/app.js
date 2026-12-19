@@ -4,10 +4,13 @@ const bodyEl = document.querySelector('body');
 if(divEl.length > 0) {
   divEl.forEach(function(item) {
     item.addEventListener('click', function(e) {
-      e.currentTarget.classList.add('clicked');
-      console.log(e.currentTarget);
-    })
-  })
+      const divTimeEl = e.currentTarget;
+      const time = Number(divTimeEl.dataset.time) || 0;
+      setTimeout(function() {
+        divTimeEl.classList.add('clicked');
+      }, time)      
+    })  
+  })  
 }
 
 if(bodyEl) {
