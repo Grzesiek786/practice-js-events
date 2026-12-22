@@ -13,14 +13,22 @@ const pEl = document.querySelectorAll("p.text");
 const handleParagraphClick = function (e) {
   const paragraph = e.currentTarget;
   const id = paragraph.dataset.id;
-  stats.paragraphs[id]++;
+  if(stats.paragraphs[id]) {
+    stats.paragraphs[id]++;
+  } else {
+    stats.paragraphs[id] = 1;
+  }
   console.log(e.target);
   console.log(e.currentTarget);
   const link = e.target.closest("a.link");
   if (link) {
     e.preventDefault();
     const getLink = link.getAttribute("href");
-    stats.links[getLink]++;
+    if (stats.links[getLink]) {
+      stats.links[getLink]++;
+    } else {
+      stats.links[getLink] = 1;
+    }
   }
 };
 
