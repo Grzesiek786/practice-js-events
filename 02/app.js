@@ -3,7 +3,7 @@ const init = function() {
   const divEl = document.querySelector('div');
   
   const onMove = function(e) {
-    divEl.style.backgroundColor = `rgb(${e.x}, ${e.y}, ${e.y})`;
+    divEl.style.backgroundColor = `rgb(${e.y}, ${Math.round(Math.random() * 255)}, ${e.y})`;
     console.log(`X: ${e.x} Y: ${e.y}`);
   };
   
