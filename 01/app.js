@@ -1,4 +1,7 @@
 const btnEl = document.querySelector('button');
-btnEl.addEventListener('click', function() {
-  console.log('clicked!');
-});
+if(btnEl) {
+  btnEl.addEventListener('click', function() {
+    console.log('clicked!');
+  });
+}
+  
